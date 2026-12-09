@@ -578,7 +578,7 @@
         <div class="cable-row">
           <div class="cable-label">${scenario.cableLabel}</div>
           <div class="cable-line"></div>
-          <span class="badge">${scenario.badgeText}</span>
+          <span class="badge hidden">${scenario.badgeText}</span>
         </div>
       `;
 
@@ -775,7 +775,7 @@
       feedback.className = `feedback ${isCorrect ? "correct" : "incorrect"}`;
       feedback.innerHTML = `
         <strong>${isCorrect ? "Correct!" : "Incorrect"}</strong>
-        ${scenario.explanation}
+        ${scenario.cableLabel} is ${scenario.badgeText}. ${scenario.explanation}
       `;
 
       scoreStatus.textContent = `Score: ${score}`;
